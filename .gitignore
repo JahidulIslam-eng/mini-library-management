@@ -23,3 +23,16 @@ backend-build.log
 # System
 .DS_Store
 Thumbs.db
+
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+
+# Playwright
+/playwright-report/
+/test-results/
+
+node_modules/
