@@ -1,0 +1,25 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Laravel
+/backend/vendor/
+/backend/storage/logs/*
+/backend/bootstrap/cache/*
+/backend/.phpunit.cache
+
+# Next.js
+/frontend/node_modules/
+/frontend/.next/
+/frontend/out/
+
+/database/library_management.sql
+
+
+# Docker build logs
+backend-build.log
+
+# System
+.DS_Store
+Thumbs.db
